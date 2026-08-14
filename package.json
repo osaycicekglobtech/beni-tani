@@ -1,0 +1,30 @@
+{
+  "name": "beni-tani",
+  "version": "0.1.0",
+  "description": "Beni Tanı (BT) — your local, private profile for every AI. Yapay zekâların seni tanımasını sağlayan yerel program.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "beni-tani": "bin/beni-tani.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/beni-tani.js",
+    "mcp": "node bin/beni-tani.js mcp",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^4"
+  },
+  "keywords": [
+    "mcp",
+    "ai",
+    "personalization",
+    "memory",
+    "profile",
+    "local-first"
+  ]
+}
