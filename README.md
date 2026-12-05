@@ -80,3 +80,7 @@ No build step. Runtime dependencies: `@modelcontextprotocol/sdk`, `zod`.
 ## License
 
 [MIT](LICENSE)
+
+## Lisans
+
+MIT. Katkılar ve geri bildirimler için issue açabilirsiniz.
